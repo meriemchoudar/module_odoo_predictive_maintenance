@@ -1,0 +1,9 @@
+name,equipment_id,maintenance_type,request_date
+Fuite hydraulique,Presse hydraulique,corrective,2026-08-05
+Joint use,Presse hydraulique,corrective,2026-09-04
+Pompe bruyante,Presse hydraulique,corrective,2026-10-06
+Fuite verin,Presse hydraulique,corrective,2026-11-05
+Pression faible,Presse hydraulique,corrective,2026-12-03
+Vibration broche,Tour CNC,corrective,2026-07-01
+Surchauffe moteur,Tour CNC,corrective,2026-09-14
+Defaut capteur,Tour CNC,corrective,2026-12-01
