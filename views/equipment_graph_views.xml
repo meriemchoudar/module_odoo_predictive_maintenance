@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Graph view: MTBF & failure count per equipment -->
+    <record id="equipment_graph_pdm" model="ir.ui.view">
+        <field name="name">maintenance.equipment.graph.pdm</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="arch" type="xml">
+            <graph string="Analyse prédictive des équipements" type="bar">
+                <field name="name"/>
+                <field name="pdm_mtbf" type="measure"/>
+                <field name="pdm_failure_count" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <!-- Pivot view: predictive indicators summary -->
+    <record id="equipment_pivot_pdm" model="ir.ui.view">
+        <field name="name">maintenance.equipment.pivot.pdm</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="arch" type="xml">
+            <pivot string="Indicateurs prédictifs">
+                <field name="name" type="row"/>
+                <field name="pdm_status" type="col"/>
+                <field name="pdm_mtbf" type="measure"/>
+                <field name="pdm_failure_count" type="measure"/>
+                <field name="pdm_days_left" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <!-- Window action for Graph & Pivot analysis -->
+    <record id="action_equipment_pdm_analytics" model="ir.actions.act_window">
+        <field name="name">Analyses prédictives</field>
+        <field name="res_model">maintenance.equipment</field>
+        <field name="view_mode">graph,pivot,tree,form</field>
+    </record>
+
+    <!-- Menu under Maintenance Reporting -->
+    <menuitem id="menu_maintenance_pdm_analytics"
+              name="Analyses prédictives"
+              parent="maintenance.maintenance_reporting"
+              action="action_equipment_pdm_analytics"
+              sequence="50"/>
+</odoo>

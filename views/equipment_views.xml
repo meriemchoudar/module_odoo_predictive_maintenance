@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="equipment_form_pdm" model="ir.ui.view">
+        <field name="name">maintenance.equipment.form.pdm</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="before">
+                <header>
+                    <button name="action_pdm_plan" type="object"
+                            string="Analyser et planifier" class="btn-primary"/>
+                </header>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <group string="Maintenance prédictive">
+                    <group>
+                        <field name="pdm_failure_count"/>
+                        <field name="pdm_threshold"/>
+                        <field name="pdm_mtbf"/>
+                        <field name="pdm_next_failure"/>
+                    </group>
+                    <group>
+                        <field name="pdm_days_left"/>
+                        <field name="pdm_status" widget="badge"
+                               decoration-danger="pdm_status == 'critical'"
+                               decoration-success="pdm_status == 'ok'"/>
+                        <field name="pdm_error"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
