@@ -2,7 +2,7 @@
 
 The `predictive_maintenance` module estimates the next failure of each machine from its corrective maintenance history, and lets the user plan a preventive request.
 
-Team: Ikram, Meriem, Marwa, Loubna.
+Team:Kherouf  Ikram,choudar Meriem,Mahiddine Marwa, Chamaine Loubna.
 
 ## Requirements
 
@@ -11,7 +11,9 @@ Team: Ikram, Meriem, Marwa, Loubna.
 
 ## Installation
 
-1. Copy the `predictive_maintenance` folder to `C:\odoo-custom-addons\`.
+1. 1. Download the repository (Code > Download ZIP), extract it, rename
+   the folder to `predictive_maintenance`, and copy it to
+   `C:\odoo-custom-addons\`.
 2. Check that `addons_path` in your `odoo.conf` includes Odoo’s `addons` folder and `C:\odoo-custom-addons`.
 3. Restart Odoo, enable developer mode, then in Apps: “Update Apps List” and activate “Maintenance Prédictive”.
 
@@ -50,11 +52,12 @@ The preventive request is scheduled 3 days before the estimated failure (not bef
 
 `predictive_maintenance.bpmn` shows the operational flow and the predictive maintenance flow.
 
-## Analyses et automatisation
-- Graphique et tableau croisé : menu « Analyses prédictives »
-  dans les rapports de Maintenance.
-- Actualisation automatique des indicateurs chaque jour.
-- Droits d'accès sur les équipements
+## Analytics and automation
+
+- Graph and pivot views: “Analyses prédictives” menu
+  under Maintenance reporting.
+- Automatic daily refresh of the indicators.
+- Access rights on equipment.
 
 
 
