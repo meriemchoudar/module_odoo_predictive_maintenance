@@ -12,7 +12,7 @@ Major: MIMI
 
 ## Installation
 
-1. 1. Download the repository (Code > Download ZIP), extract it, rename
+1. Download the repository (Code > Download ZIP), extract it, rename
    the folder to `predictive_maintenance`, and copy it to
    `C:\odoo-custom-addons\`.
 2. Check that `addons_path` in your `odoo.conf` includes Odoo’s `addons` folder and `C:\odoo-custom-addons`.
