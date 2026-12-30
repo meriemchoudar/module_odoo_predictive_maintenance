@@ -2,7 +2,8 @@
 
 The `predictive_maintenance` module estimates the next failure of each machine from its corrective maintenance history, and lets the user plan a preventive request.
 
-Team:Kherouf  Ikram,choudar Meriem,Mahiddine Marwa, Chamaine Loubna.
+Team: Kherouf  Ikram,choudar Meriem,Mahiddine Marwa, Chamaine Loubna.
+Major: MIMI
 
 ## Requirements
 
